@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Home{% endblock %}
+
+{% block content %}
+<h1>หน้า Home</h1>
+
+<p><strong>ชื่อ:</strong> {{ student_name }}</p>
+<p><strong>รหัส:</strong> {{ display_id }}</p>
+
+<img src="{{ url_for('static', filename='images/Profile.jpg') }}" width="250">
+
+<h3>ลิงก์</h3>
+<ul>
+    <li><a href="{{ github_url }}" target="_blank">GitHub Repo</a></li>
+    <li><a href="{{ dockerhub_url }}" target="_blank">Docker Hub</a></li>
+</ul>
+{% endblock %}

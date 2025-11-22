@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}Docker{% endblock %}
+
+{% block content %}
+<h1>สรุป Docker</h1>
+
+<p>
+Docker เป็นระบบที่ใช้สร้าง <strong>Image</strong> และ <strong>Container</strong>  
+ทำให้แอปสามารถรันได้เหมือนกันทุกเครื่อง ไม่ขึ้นกับสภาพแวดล้อมของระบบ
+</p>
+
+<p>
+คำสั่งพื้นฐานเช่น  
+<code>docker build</code>, <code>docker run</code>, <code>docker ps</code>, <code>docker images</code>
+</p>
+
+<a href="{{ url_for('home') }}">กลับหน้า Home</a>
+{% endblock %}

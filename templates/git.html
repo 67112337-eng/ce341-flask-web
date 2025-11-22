@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}Git{% endblock %}
+
+{% block content %}
+<h1>สรุป Git / GitHub</h1>
+
+<p>
+Git คือระบบควบคุมเวอร์ชัน (Version Control) ที่ใช้ติดตามการแก้ไขโค้ด  
+GitHub คือที่เก็บโค้ดออนไลน์ที่ใช้ร่วมกับ Git เพื่อแชร์โปรเจกต์และทำงานร่วมกัน
+</p>
+
+<p>
+คำสั่งพื้นฐาน เช่น  
+<code>git init</code>, <code>git add</code>, <code>git commit</code>, <code>git push</code>
+</p>
+
+<a href="{{ url_for('home') }}">กลับหน้า Home</a>
+{% endblock %}
